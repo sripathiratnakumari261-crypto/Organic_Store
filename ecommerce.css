@@ -1,0 +1,31 @@
+.navbar{
+    background-color: pink;
+}
+.navbar-light .nav-item .nav-link{
+    color:rgb(33, 33, 224);
+}
+#home{
+    background-image:url('https://media.istockphoto.com/id/467652436/photo/fresh-mixed-fruits.jpg?b=1&s=1024x1024&w=0&k=20&c=_B990i3tA_CDD-saUjdxxIticok_pn5nB_AjGIAW0A4=') ;
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+
+}
+.heading{
+    color:white;
+    text-shadow: 2px 3px 4px black;
+    font-size: 45px;
+}
+.aboutinfo{
+    color: black;
+}
+/* .fruits{
+aspect-ratio: 2/1;
+}  */
+  .Map{
+    margin-left: 70px;
+    margin-right: 50px;
+  }
+  #footer{
+    background-color:rgb(215, 228, 233);
+  }
